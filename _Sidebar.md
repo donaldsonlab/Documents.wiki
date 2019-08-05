@@ -1,1 +1,1 @@
-1. [Home](https://github.com/donaldsonlab/Documents/wiki/Documents Home)
+1. [Home](https://github.com/donaldsonlab/Documents/wiki/Documents-Home)
